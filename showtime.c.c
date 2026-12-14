@@ -1,6 +1,10 @@
 
 #include <stdio.h>
 #include <string.h>
+void addShowtime();
+void viewShowtimes();
+void setTicketPrice();
+
 
 #define MAX 100
 
