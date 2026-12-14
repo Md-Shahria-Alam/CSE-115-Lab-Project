@@ -1,6 +1,11 @@
 #include<stdio.h>
 #include<string.h>
 #include<stdlib.h>
+int checkSameID(int id);
+void addMovie();
+void viewAllMovies();
+void searchMovie();
+void deleteMovie();
 struct Movie
 {
     int movieID;
