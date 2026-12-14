@@ -2,6 +2,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+void clearInputBuffer();
+void viewMovies();
+void viewMovieDetails();
+void viewShowtimes();
+void customerPanel();
 
 // ==========================================
 //       MOVIE TICKET MANAGEMENT SYSTEM
@@ -9,6 +14,7 @@
 // ==========================================
 
 #define TOTAL_MOVIES 12
+
 
 // Movie Structure
 struct Movie {
