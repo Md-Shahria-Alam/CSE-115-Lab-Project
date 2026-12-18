@@ -1,0 +1,8 @@
+101|Hawa|10:00 AM|250
+101|Hawa|06:30 PM|300
+102|Poran|01:30 PM|250
+102|Poran|09:00 PM|300
+103|Aynabaji|11:30 AM|220
+103|Aynabaji|07:00 PM|280
+104|Debi|03:00 PM|200
+105|Dhaka Attack|05:00 PM|280
