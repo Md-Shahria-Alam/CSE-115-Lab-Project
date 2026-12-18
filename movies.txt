@@ -1,0 +1,5 @@
+101|Hawa|Drama|2.10
+102|Poran|Romance|2.05
+103|Aynabaji|Thriller|2.15
+104|Debi|Mystery|1.50
+105|Dhaka Attack|Action|2.20
